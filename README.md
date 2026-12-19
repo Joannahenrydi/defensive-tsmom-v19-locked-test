@@ -8,6 +8,10 @@ Net Sharpe fell from **0.927 to 0.150**. Doubling modeled costs on identical tra
 
 [Reproduce the study](#reproduce) · [Research portfolio](https://github.com/Joannahenrydi)
 
+### [Why did Sharpe fall?](reports/failure_attribution/README.md)
+
+Credit ETFs account for **0.580 of the 0.777 decline** from development to holdout. The retrospective study separates underlying ETF returns, position sizes, timing and costs. It also compares the strategy with volatility-matched SPY and a five-ETF factor model.
+
 ![Drawdown during the v19 holdout](reports/locked_test/figures/02_drawdown.png)
 
 This repository contains one frozen strategy and its prespecified 2021–2024 locked-test protocol.

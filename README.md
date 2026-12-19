@@ -1,4 +1,14 @@
-# v19 Defensive TSMOM — Locked Test
+# Cross-asset trend | The 2021–2024 holdout
+
+**Did the frozen v19 rule retain its development performance?**
+
+Net Sharpe fell from **0.927 to 0.150**. Doubling modeled costs on identical trades lowered holdout Sharpe to **0.147**. The top five ETFs accounted for 78% of absolute contribution.
+
+**Decision** — Keep orders disabled. The rule cleared a minimal positive-return threshold but failed the subsequent entry-date stability check.
+
+[Reproduce the study](#reproduce) · [Research portfolio](https://github.com/Joannahenrydi)
+
+![Drawdown during the v19 holdout](reports/locked_test/figures/02_drawdown.png)
 
 This repository contains one frozen strategy and its prespecified 2021–2024 locked-test protocol.
 It intentionally excludes every other research version.
